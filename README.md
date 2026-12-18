@@ -1,17 +1,12 @@
 # todo
 
-A new Flutter project.
+# To-Do List App
 
-## Getting Started
+Flutter to-do app with add, edit, delete, complete, clear done, and a details screen.
 
-This project is a starting point for a Flutter application.
+**Tech:** Flutter, go_router, flutter_riverpod, shared_preferences
 
-A few resources to get you started if this is your first Flutter project:
+**Run:** `flutter pub get` then `flutter run`
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## AI Usage
+I used Claude. It explained the steps and showed example code. I wrote the files, ran and tested the app, and fixed the errors myself. I used it to learn Riverpod and GoRouter, and I made sure I understood the code before keeping it.
