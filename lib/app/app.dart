@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:todo/features/todos/presentation/screen/todoscreen.dart';
+import 'package:todo/app/router.dart';
 import 'package:todo/core/theme.dart';
 
 class MyApp extends StatelessWidget {
@@ -7,10 +7,10 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return MaterialApp.router(
+      routerConfig: appRouter,
       themeMode: ThemeMode.light,
       theme: AppTheme.lightTheme,
-      home: TodoScreen(),
       debugShowCheckedModeBanner: false,
     );
   }
